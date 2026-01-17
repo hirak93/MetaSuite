@@ -423,7 +423,7 @@ landingPageUI <- function(id) {
           div(class = "timeline-marker"),
           div(
             class = "timeline-content",
-            h4(icon("check-circle"), " Phase 2: MMeta-Analysis Toolkit"),
+            h4(icon("check-circle"), " Phase 2: Meta-Analysis Toolkit"),
             tags$ul(
               tags$li("Fixed- and random-effects meta-analysis"),
               tags$li("Forest plots with subgroup analysis"),
@@ -455,7 +455,7 @@ landingPageUI <- function(id) {
           div(class = "timeline-marker"),
           div(
             class = "timeline-content",
-            h4(icon("lightbulb"), " Phase 4: AAdvanced & Integrative Features"),
+            h4(icon("lightbulb"), " Phase 4: Advanced & Integrative Features"),
             tags$ul(
               tags$li("Meta-regression and advanced moderator analyses"),
               tags$li("Bayesian network meta-analysis models"),
