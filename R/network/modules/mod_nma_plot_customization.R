@@ -154,7 +154,7 @@ nmaPlotCustomizationServer <- function(id, treatment_classes = reactive(NULL)) {
       
       showModal(
         modalDialog(
-          title = tagList(icon("palette"), "NMA Plot Customization"),
+          title = tagList(icon("palette"), "Plot Customization"),
           size = "xl",
           easyClose = TRUE,
           footer = tagList(

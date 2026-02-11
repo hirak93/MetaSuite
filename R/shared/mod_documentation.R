@@ -126,20 +126,20 @@ documentationUI <- function(id) {
         ),
         
         # Footer
-        div(
-          style = "margin-top: 40px; padding-top: 20px; border-top: 2px solid #e0e0e0;",
-          tags$small(
-            style = "color: #7F8C8D;",
-            icon("quote-left"),
-            " ",
-            tags$a(
-              "How to Cite",
-              href = "#",
-              onclick = sprintf("Shiny.setInputValue('%s', 'citation', {priority: 'event'})", ns("section")),
-              style = "color: #667eea; text-decoration: none; font-weight: 600;"
-            )
-          )
-        )
+        # div(
+        #   style = "margin-top: 40px; padding-top: 20px; border-top: 2px solid #e0e0e0;",
+        #   tags$small(
+        #     style = "color: #7F8C8D;",
+        #     icon("quote-left"),
+        #     " ",
+        #     tags$a(
+        #       "How to Cite",
+        #       href = "#",
+        #       onclick = sprintf("Shiny.setInputValue('%s', 'citation', {priority: 'event'})", ns("section")),
+        #       style = "color: #667eea; text-decoration: none; font-weight: 600;"
+        #     )
+        #   )
+        # )
       ),
       
       # Main Content Area
@@ -184,7 +184,7 @@ documentationServer <- function(id) {
              "meta" = meta_content(),
              "nma" = nma_content(),
              "faqs" = faqs_content(),
-             "citation" = citation_content(),
+             # "citation" = citation_content(),
              getting_started_content()
       )
     })
@@ -3064,49 +3064,49 @@ faqs_content <- function() {
   )
 }
 
-citation_content <- function() {
-  tagList(
-    h1(icon("quote-left"), " How to Cite MetaSuite", 
-       style = "color: #1d3557; margin-bottom: 30px;"),
-    
-    p("If you use MetaSuite in your research, please cite it as follows:"),
-    
-    # APA Citation
-    div(
-      style = "background: #f8f9fa; padding: 25px; border-radius: 8px; margin: 25px 0; border-left: 4px solid #1d3557;",
-      h4("APA Format", style = "color: #1d3557; margin-top: 0;"),
-      p(
-        style = "font-family: 'Georgia', serif; line-height: 1.8; margin: 0;",
-        "MetaSuite Collaborative. (2025). ", 
-        tags$em("MetaSuite: A comprehensive toolkit for evidence synthesis and meta-analysis"), 
-        " (Version 1.0.0) [Computer software]. https://metasuite.org"
-      )
-    ),
-    
-    # BibTeX
-    h4("BibTeX Entry", style = "color: #1d3557; margin-top: 40px;"),
-    div(
-      style = "background: #2d2d2d; padding: 25px; border-radius: 8px; margin: 20px 0;",
-      tags$pre(
-        style = "color: #f8f9fa; margin: 0; overflow-x: auto; font-size: 13px;",
-        "@software{metasuite2025,
-  author = {{MetaSuite Collaborative}},
-  title = {MetaSuite: A Comprehensive Toolkit for Evidence Synthesis},
-  year = {2025},
-  version = {1.0.0},
-  url = {https://metasuite.org}
-}"
-      )
-    ),
-    
-    # License
-    div(
-      style = "background: #E8F4F8; padding: 25px; border-radius: 8px; margin: 40px 0 0 0;",
-      h4(icon("scale-balanced", style = "color: #457b9d;"), " License Information", 
-         style = "color: #1d3557; margin-top: 0;"),
-      p("MetaSuite is released under the MIT License. You are free to use, modify, and distribute 
-        this software for academic and commercial purposes with proper attribution.")
-    )
-  )
-}
+# citation_content <- function() {
+#   tagList(
+#     h1(icon("quote-left"), " How to Cite MetaSuite", 
+#        style = "color: #1d3557; margin-bottom: 30px;"),
+#     
+#     p("If you use MetaSuite in your research, please cite it as follows:"),
+#     
+#     # APA Citation
+#     div(
+#       style = "background: #f8f9fa; padding: 25px; border-radius: 8px; margin: 25px 0; border-left: 4px solid #1d3557;",
+#       h4("APA Format", style = "color: #1d3557; margin-top: 0;"),
+#       p(
+#         style = "font-family: 'Georgia', serif; line-height: 1.8; margin: 0;",
+#         "MetaSuite Collaborative. (2025). ", 
+#         tags$em("MetaSuite: A comprehensive toolkit for evidence synthesis and meta-analysis"), 
+#         " (Version 1.0.0) [Computer software]. https://metasuite.org"
+#       )
+#     ),
+#     
+#     # BibTeX
+#     h4("BibTeX Entry", style = "color: #1d3557; margin-top: 40px;"),
+#     div(
+#       style = "background: #2d2d2d; padding: 25px; border-radius: 8px; margin: 20px 0;",
+#       tags$pre(
+#         style = "color: #f8f9fa; margin: 0; overflow-x: auto; font-size: 13px;",
+#         "@software{metasuite2025,
+#   author = {{MetaSuite Collaborative}},
+#   title = {MetaSuite: A Comprehensive Toolkit for Evidence Synthesis},
+#   year = {2025},
+#   version = {1.0.0},
+#   url = {https://metasuite.org}
+# }"
+#       )
+#     ),
+#     
+#     # License
+#     div(
+#       style = "background: #E8F4F8; padding: 25px; border-radius: 8px; margin: 40px 0 0 0;",
+#       h4(icon("scale-balanced", style = "color: #457b9d;"), " License Information", 
+#          style = "color: #1d3557; margin-top: 0;"),
+#       p("MetaSuite is released under the MIT License. You are free to use, modify, and distribute 
+#         this software for academic and commercial purposes with proper attribution.")
+#     )
+#   )
+# }
 

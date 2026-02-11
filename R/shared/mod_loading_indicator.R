@@ -16,7 +16,7 @@ loadingIndicatorUI <- function(id, style = "dots-wave", message = "Generating pl
                         "dots" = div(class = "loader-dots", 
                                      tags$span(), tags$span(), tags$span()),
                         
-                        "dots-wave" = div(class = "loader-dots-wave",  # NEW - recommended!
+                        "dots-wave" = div(class = "loader-dots-wave",  
                                           tags$span(), tags$span(), tags$span(), 
                                           tags$span(), tags$span()),
                         
@@ -25,12 +25,12 @@ loadingIndicatorUI <- function(id, style = "dots-wave", message = "Generating pl
                         
                         "pulse" = div(class = "loader-pulse"),
                         
-                        "dual-ring" = div(class = "loader-dual-ring"),  # NEW
+                        "dual-ring" = div(class = "loader-dual-ring"),  
                         
-                        "orbit" = div(class = "loader-orbit",  # NEW
+                        "orbit" = div(class = "loader-orbit",  
                                       tags$span(), tags$span(), tags$span(), tags$span()),
                         
-                        "ripple" = div(class = "loader-ripple",  # NEW
+                        "ripple" = div(class = "loader-ripple",  
                                        tags$span(), tags$span()),
                         
                         # Default to dots-wave
